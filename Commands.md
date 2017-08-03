@@ -25,6 +25,11 @@ Use a pass:
 
 `/traitor , /detective or /role`
 
+
+See your stats:
+
+`/ttt stats [player] or if enabled /stats`
+
 # Admin Commands
 
 Create arena
