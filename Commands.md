@@ -5,19 +5,24 @@ Join an arena:
 
 `/ttt join <arenaname>`
 
+
 Leave an arena:
 
 `/ttt leave`
+
 
 Write a message in the traitorchat:
 
 `/tc <message>`
 
+
 Open the shop:
 
 `/shop or /tshop`
 
-Use a pass
+
+Use a pass:
+
 `/traitor , /detective or /role`
 
 # Admin Commands
