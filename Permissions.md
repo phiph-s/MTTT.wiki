@@ -1,4 +1,9 @@
 # Permissions
+
+You don't have to give your players any permission to play TTT. There are no permissions for joining, leaving or using passes.
+
+***
+
 **ttt.setup**
 This permission allows you to run every admin-command.
 
