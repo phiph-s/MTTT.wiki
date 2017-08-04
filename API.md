@@ -57,7 +57,7 @@ public void onRoleKillRoleEvent (RoleKillRoleEvent e){
     }
 
 ```
-### ArenaStateChangeEvent e
+### ArenaStateChangeEvent
 Triggered when a arena changes its gamestate (waiting , ingame , end)
 Also triggered when a arena restarts in infinite mode (from: end , to: waiting)
 ```java
