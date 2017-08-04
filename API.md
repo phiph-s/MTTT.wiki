@@ -18,3 +18,15 @@ public void onEnable(){
      }
 }
 ```
+## TTTApi object functions
+`getArena(String name) returns Arena` - Returns Arena object with given name, null if arena is non existing.    
+`getArena(Player player) returns Arena` - Returns Arena object where the player is in, null if player is not ingame.   
+`getPlayer(Player player) returns TTTPlayer` - Returns TTTPlayer object of Player player.   
+
+## TTTPlayer object functions
+`isPlaying() returns boolean` - Returns true if player is playing.   
+`getRole() returns String` - Returns the role of the player in the current arena.   
+`getColoredRole() returns String` - Returns the colored role of the player in the current arena.   
+`leave(boolean silent) returns nothing` - Leaves the player from the current arena.   
+`join(Arena a) returns nothing` - Tries to join the player to the given arena.   
+`getPlayer() returns Player` - Returns the spigot Player object.   
