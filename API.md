@@ -30,3 +30,50 @@ public void onEnable(){
 `leave(boolean silent) returns nothing` - Leaves the player from the current arena.   
 `join(Arena a) returns nothing` - Tries to join the player to the given arena.   
 `getPlayer() returns Player` - Returns the spigot Player object.   
+
+## Events
+### RoleKillRoleEvent
+Triggered when a player gets killed by another player ingame.
+```java
+@EventHandler
+public void onRoleKillRoleEvent (RoleKillRoleEvent e){
+     ...
+}
+
+//Event functions
+    public Arena getArena() {
+    }
+
+    public Player getKiller() {
+    }
+
+    public Player getPlayer() {
+    }
+    
+    public String getPlayerRole() {
+    }
+    
+    public String getKillerRole() {
+    }
+
+```
+### ArenaStateChangeEvent e
+Triggered when a arena changes its gamestate (waiting , ingame , end)
+Also triggered when a arena restarts in infinite mode (from: end , to: waiting)
+```java
+@EventHandler
+public void onArenaStateChangeEvent (ArenaStateChangeEvent e){
+     ...
+}
+
+//Event functions
+    public Arena getArena() {
+    }
+
+    public String getFrom() {
+    }
+
+    public String getTo() {
+    }
+
+```
